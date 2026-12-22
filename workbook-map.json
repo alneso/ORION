@@ -1,0 +1,4539 @@
+{
+  "sheets": [
+    {
+      "name": "Bancodados ",
+      "headerRow": 2,
+      "rows": 963,
+      "headers": [
+        "índice",
+        "NOME DE GUERRA",
+        "NR",
+        "NOME COMPLETO ALUNO",
+        "Ano EM CURSO",
+        "TURMA",
+        "SITUAÇÃO",
+        "EDUCAÇÃO ESPECIAL",
+        "SEXO",
+        "DATA DA MATRÍCULA",
+        "PUBLICAÇÃO DA MATRÍCULA",
+        "e-mail",
+        "celular",
+        "número único SINCOMIL",
+        "CPF",
+        "Identificação Educacenso",
+        "Cor/Raça Educacenso",
+        "DATA DE NASCIMENTO",
+        "NATURALIDADE",
+        "PAGAM. EM CONTRACHEQUE",
+        "DESCONTO QME",
+        "ADERIU APM (S/N)?",
+        "PAI",
+        "MÃE",
+        "RESP. DEPENDÊNCIA/AMPARO",
+        "FORÇA",
+        "POSTO/GRAD",
+        "POSTO/GRAD EQUIVALENTE",
+        "OM Militar Responsável (formatação pendente",
+        "Situação Militar Responsável",
+        "RESP. FINANCEIRO (SINCOMIL)",
+        "CPF RESP. FIN.",
+        "Tel. Celular (Cias) ",
+        "Tel. Fixo (Sincomil)",
+        "Tel. Celular Resp (Sincomil) ",
+        "E-mail Resp (Sincomil)"
+      ],
+      "types": {
+        "índice": [
+          "number_or_date"
+        ],
+        "NOME DE GUERRA": [
+          "text"
+        ],
+        "NR": [
+          "number_or_date"
+        ],
+        "NOME COMPLETO ALUNO": [
+          "text"
+        ],
+        "Ano EM CURSO": [
+          "text"
+        ],
+        "TURMA": [
+          "text"
+        ],
+        "SITUAÇÃO": [
+          "text"
+        ],
+        "EDUCAÇÃO ESPECIAL": [
+          "text"
+        ],
+        "SEXO": [
+          "text"
+        ],
+        "DATA DA MATRÍCULA": [
+          "text",
+          "number_or_date"
+        ],
+        "PUBLICAÇÃO DA MATRÍCULA": [
+          "text",
+          "number_or_date"
+        ],
+        "e-mail": [
+          "text"
+        ],
+        "celular": [
+          "text",
+          "number_or_date"
+        ],
+        "número único SINCOMIL": [
+          "text",
+          "number_or_date"
+        ],
+        "CPF": [
+          "text"
+        ],
+        "Identificação Educacenso": [
+          "number_or_date",
+          "text"
+        ],
+        "Cor/Raça Educacenso": [
+          "text"
+        ],
+        "DATA DE NASCIMENTO": [
+          "number_or_date",
+          "text"
+        ],
+        "NATURALIDADE": [
+          "text"
+        ],
+        "PAGAM. EM CONTRACHEQUE": [
+          "text",
+          "number_or_date"
+        ],
+        "DESCONTO QME": [
+          "text"
+        ],
+        "ADERIU APM (S/N)?": [
+          "text"
+        ],
+        "PAI": [
+          "text"
+        ],
+        "MÃE": [
+          "text"
+        ],
+        "RESP. DEPENDÊNCIA/AMPARO": [
+          "text"
+        ],
+        "FORÇA": [
+          "text"
+        ],
+        "POSTO/GRAD": [
+          "text"
+        ],
+        "POSTO/GRAD EQUIVALENTE": [
+          "text"
+        ],
+        "OM Militar Responsável (formatação pendente": [
+          "text"
+        ],
+        "Situação Militar Responsável": [
+          "text"
+        ],
+        "RESP. FINANCEIRO (SINCOMIL)": [
+          "text"
+        ],
+        "CPF RESP. FIN.": [
+          "number_or_date",
+          "text"
+        ],
+        "Tel. Celular (Cias) ": [
+          "text",
+          "number_or_date"
+        ],
+        "Tel. Fixo (Sincomil)": [
+          "text",
+          "number_or_date"
+        ],
+        "Tel. Celular Resp (Sincomil) ": [
+          "text",
+          "number_or_date"
+        ],
+        "E-mail Resp (Sincomil)": [
+          "text"
+        ]
+      },
+      "nrCandidates": [
+        "NR",
+        "número único SINCOMIL"
+      ]
+    },
+    {
+      "name": "QUADROS",
+      "headerRow": 2,
+      "rows": 69,
+      "headers": [
+        "EFETIVO DE ALUNOS POR ANO ESCOLAR (SITUAÇÃO ATIVO) - Atualização - 07/dez",
+        "50",
+        "NÚMERO DE DEPENDENTES"
+      ],
+      "types": {
+        "50": [
+          "text",
+          "number_or_date"
+        ],
+        "EFETIVO DE ALUNOS POR ANO ESCOLAR (SITUAÇÃO ATIVO) - Atualização - 07/dez": [
+          "text",
+          "number_or_date"
+        ],
+        "NÚMERO DE DEPENDENTES": [
+          "number_or_date"
+        ]
+      },
+      "nrCandidates": [
+        "NÚMERO DE DEPENDENTES"
+      ]
+    },
+    {
+      "name": "Listar Dados",
+      "headerRow": 1,
+      "rows": 292,
+      "headers": [
+        "Auxílio da pesquisa",
+        "Indicador de pane",
+        "NR",
+        "NOME COMPLETO ALUNO",
+        "NOME DE GUERRA",
+        "Ano EM CURSO",
+        "RESP. DEPENDÊNCIA/AMPARO",
+        "e-mail",
+        "Tel. Celular Resp (Sincomil) ",
+        "Tel. Fixo (Sincomil)"
+      ],
+      "types": {
+        "Auxílio da pesquisa": [
+          "number_or_date"
+        ],
+        "Indicador de pane": [
+          "text"
+        ],
+        "NR": [
+          "number_or_date"
+        ],
+        "NOME COMPLETO ALUNO": [
+          "text"
+        ],
+        "NOME DE GUERRA": [
+          "text",
+          "number_or_date"
+        ],
+        "Ano EM CURSO": [
+          "text",
+          "number_or_date"
+        ],
+        "RESP. DEPENDÊNCIA/AMPARO": [
+          "text",
+          "number_or_date"
+        ],
+        "e-mail": [
+          "text",
+          "number_or_date"
+        ],
+        "Tel. Celular Resp (Sincomil) ": [
+          "text",
+          "number_or_date"
+        ],
+        "Tel. Fixo (Sincomil)": [
+          "text",
+          "number_or_date"
+        ]
+      },
+      "nrCandidates": [
+        "NR"
+      ]
+    },
+    {
+      "name": "DADOSFO",
+      "headerRow": 1,
+      "rows": 17,
+      "headers": [
+        "xxxx",
+        "JULGAMENTO",
+        "7",
+        "LANÇAMENTO MEDIDA SINCOMIL",
+        "9",
+        "10",
+        "11"
+      ],
+      "types": {
+        "7": [
+          "number_or_date"
+        ],
+        "9": [
+          "number_or_date"
+        ],
+        "10": [
+          "number_or_date"
+        ],
+        "11": [
+          "number_or_date"
+        ],
+        "xxxx": [],
+        "JULGAMENTO": [
+          "text",
+          "number_or_date"
+        ],
+        "LANÇAMENTO MEDIDA SINCOMIL": [
+          "text"
+        ]
+      },
+      "nrCandidates": []
+    },
+    {
+      "name": "OBSERVAÇÕES",
+      "headerRow": 1,
+      "rows": 24,
+      "headers": [
+        "CONSOLIDAR ADVERTENCIA DE IMEDIATO APOS LANÇAMENTO NO SINCOMIL"
+      ],
+      "types": {
+        "CONSOLIDAR ADVERTENCIA DE IMEDIATO APOS LANÇAMENTO NO SINCOMIL": [
+          "text"
+        ]
+      },
+      "nrCandidates": []
+    },
+    {
+      "name": "COMPORTAMENTO",
+      "headerRow": 1,
+      "rows": 1095,
+      "headers": [],
+      "types": {},
+      "nrCandidates": []
+    },
+    {
+      "name": "DISPENSAS",
+      "headerRow": 2,
+      "rows": 1009,
+      "headers": [
+        "4079",
+        "ALUNO",
+        "TURMA",
+        "DATA DA \r\nDISPENSA",
+        "TIPO",
+        "STATUS",
+        "QTD\r\nDIAS",
+        "DATA DE INICIO",
+        "DATA TÉRMINO"
+      ],
+      "types": {
+        "4079": [
+          "number_or_date"
+        ],
+        "ALUNO": [
+          "text"
+        ],
+        "TURMA": [
+          "text",
+          "number_or_date"
+        ],
+        "DATA DA \r\nDISPENSA": [
+          "number_or_date",
+          "text"
+        ],
+        "TIPO": [
+          "text"
+        ],
+        "STATUS": [
+          "text"
+        ],
+        "QTD\r\nDIAS": [
+          "number_or_date"
+        ],
+        "DATA DE INICIO": [
+          "number_or_date"
+        ],
+        "DATA TÉRMINO": [
+          "number_or_date"
+        ]
+      },
+      "nrCandidates": []
+    },
+    {
+      "name": "FO POSITIVO",
+      "headerRow": 1,
+      "rows": 994,
+      "headers": [
+        "  ",
+        "DATA DO \r\nFATO",
+        "NR",
+        "NOME COMPLETO",
+        "TURMA",
+        "OBSERVADOR",
+        "DESCRIÇÃO"
+      ],
+      "types": {
+        "  ": [
+          "text",
+          "number_or_date"
+        ],
+        "DATA DO \r\nFATO": [
+          "number_or_date",
+          "text"
+        ],
+        "NR": [
+          "number_or_date",
+          "text"
+        ],
+        "NOME COMPLETO": [
+          "text"
+        ],
+        "TURMA": [
+          "number_or_date",
+          "text"
+        ],
+        "OBSERVADOR": [
+          "text"
+        ],
+        "DESCRIÇÃO": [
+          "text"
+        ]
+      },
+      "nrCandidates": [
+        "NR"
+      ]
+    },
+    {
+      "name": "1º ANO",
+      "headerRow": 2,
+      "rows": 165,
+      "headers": [
+        "7648",
+        "ALUNO",
+        "TURMA",
+        "Número FO",
+        "DATA DA \r\nOCORRENCIA",
+        "STATUS",
+        "599",
+        "OBSERVAÇOES\r\nHISTORICO",
+        "858",
+        "Classificação",
+        "7652",
+        "JULGADO \r\nSIM / NÃO",
+        "MEDIDA DISCIPLINAR",
+        "QTD\r\nDIAS",
+        "7655",
+        "AGRA\r\nVANTE",
+        "ATENU\r\nANTE",
+        "7658",
+        "PRONTO \r\nSARGENTEANTE",
+        "7660",
+        "CONSOLIDADO",
+        "7662"
+      ],
+      "types": {
+        "599": [
+          "number_or_date"
+        ],
+        "858": [
+          "number_or_date",
+          "text"
+        ],
+        "7648": [
+          "number_or_date"
+        ],
+        "7652": [],
+        "7655": [
+          "number_or_date"
+        ],
+        "7658": [
+          "number_or_date"
+        ],
+        "7660": [
+          "number_or_date"
+        ],
+        "7662": [
+          "number_or_date",
+          "text"
+        ],
+        "ALUNO": [
+          "text"
+        ],
+        "TURMA": [
+          "number_or_date"
+        ],
+        "Número FO": [
+          "number_or_date"
+        ],
+        "DATA DA \r\nOCORRENCIA": [
+          "number_or_date"
+        ],
+        "STATUS": [
+          "text",
+          "number_or_date"
+        ],
+        "OBSERVAÇOES\r\nHISTORICO": [
+          "number_or_date",
+          "text"
+        ],
+        "Classificação": [
+          "number_or_date"
+        ],
+        "JULGADO \r\nSIM / NÃO": [
+          "text"
+        ],
+        "MEDIDA DISCIPLINAR": [
+          "text"
+        ],
+        "QTD\r\nDIAS": [
+          "number_or_date"
+        ],
+        "AGRA\r\nVANTE": [
+          "text",
+          "number_or_date"
+        ],
+        "ATENU\r\nANTE": [
+          "text"
+        ],
+        "PRONTO \r\nSARGENTEANTE": [
+          "text"
+        ],
+        "CONSOLIDADO": [
+          "text"
+        ]
+      },
+      "nrCandidates": [
+        "Número FO"
+      ]
+    },
+    {
+      "name": "2º ANO",
+      "headerRow": 2,
+      "rows": 394,
+      "headers": [
+        "7773",
+        "ALUNO",
+        "TURMA",
+        "Número FO",
+        "DATA DA \r\nOCORRENCIA",
+        "STATUS",
+        "599",
+        "OBSERVAÇOES\r\nHISTORICO",
+        "858",
+        "Classificação",
+        "7652",
+        "JULGADO \r\nSIM / NÃO",
+        "MEDIDA DISCIPLINAR",
+        "QTD\r\nDIAS",
+        "7655",
+        "AGRA\r\nVANTE",
+        "ATENU\r\nANTE",
+        "7658",
+        "PRONTO \r\nSARGENTEANTE",
+        "7660",
+        "CONSOLIDADO",
+        "7662"
+      ],
+      "types": {
+        "599": [
+          "number_or_date"
+        ],
+        "858": [
+          "number_or_date"
+        ],
+        "7652": [
+          "number_or_date",
+          "text"
+        ],
+        "7655": [
+          "number_or_date"
+        ],
+        "7658": [
+          "number_or_date"
+        ],
+        "7660": [
+          "number_or_date"
+        ],
+        "7662": [
+          "number_or_date",
+          "text"
+        ],
+        "7773": [
+          "number_or_date"
+        ],
+        "ALUNO": [
+          "text"
+        ],
+        "TURMA": [
+          "number_or_date",
+          "text"
+        ],
+        "Número FO": [
+          "number_or_date"
+        ],
+        "DATA DA \r\nOCORRENCIA": [
+          "number_or_date",
+          "text"
+        ],
+        "STATUS": [
+          "text",
+          "number_or_date"
+        ],
+        "OBSERVAÇOES\r\nHISTORICO": [
+          "number_or_date",
+          "text"
+        ],
+        "Classificação": [
+          "text"
+        ],
+        "JULGADO \r\nSIM / NÃO": [
+          "text"
+        ],
+        "MEDIDA DISCIPLINAR": [
+          "text"
+        ],
+        "QTD\r\nDIAS": [
+          "number_or_date"
+        ],
+        "AGRA\r\nVANTE": [
+          "text",
+          "number_or_date"
+        ],
+        "ATENU\r\nANTE": [
+          "text"
+        ],
+        "PRONTO \r\nSARGENTEANTE": [
+          "text"
+        ],
+        "CONSOLIDADO": [
+          "text",
+          "number_or_date"
+        ]
+      },
+      "nrCandidates": [
+        "Número FO"
+      ]
+    },
+    {
+      "name": "3º ANO",
+      "headerRow": 2,
+      "rows": 251,
+      "headers": [
+        "7773",
+        "ALUNO",
+        "TURMA",
+        "Número FO",
+        "DATA DA \r\nOCORRENCIA",
+        "STATUS",
+        "599",
+        "OBSERVAÇOES\r\nHISTORICO",
+        "858",
+        "Classificação",
+        "7652",
+        "JULGADO \r\nSIM / NÃO",
+        "MEDIDA DISCIPLINAR",
+        "QTD\r\nDIAS",
+        "7655",
+        "AGRA\r\nVANTE",
+        "ATENU\r\nANTE",
+        "7658",
+        "PRONTO \r\nSARGENTEANTE",
+        "7660",
+        "CONSOLIDADO",
+        "7662"
+      ],
+      "types": {
+        "599": [
+          "number_or_date"
+        ],
+        "858": [
+          "number_or_date"
+        ],
+        "7652": [
+          "number_or_date",
+          "text"
+        ],
+        "7655": [
+          "number_or_date"
+        ],
+        "7658": [
+          "number_or_date"
+        ],
+        "7660": [
+          "number_or_date"
+        ],
+        "7662": [
+          "number_or_date",
+          "text"
+        ],
+        "7773": [
+          "number_or_date"
+        ],
+        "ALUNO": [
+          "text"
+        ],
+        "TURMA": [
+          "number_or_date"
+        ],
+        "Número FO": [
+          "number_or_date",
+          "text"
+        ],
+        "DATA DA \r\nOCORRENCIA": [
+          "number_or_date"
+        ],
+        "STATUS": [
+          "text"
+        ],
+        "OBSERVAÇOES\r\nHISTORICO": [
+          "number_or_date",
+          "text"
+        ],
+        "Classificação": [],
+        "JULGADO \r\nSIM / NÃO": [
+          "text"
+        ],
+        "MEDIDA DISCIPLINAR": [
+          "text",
+          "number_or_date"
+        ],
+        "QTD\r\nDIAS": [
+          "number_or_date"
+        ],
+        "AGRA\r\nVANTE": [
+          "text",
+          "number_or_date"
+        ],
+        "ATENU\r\nANTE": [
+          "text"
+        ],
+        "PRONTO \r\nSARGENTEANTE": [
+          "text"
+        ],
+        "CONSOLIDADO": [
+          "text",
+          "number_or_date"
+        ]
+      },
+      "nrCandidates": [
+        "Número FO"
+      ]
+    },
+    {
+      "name": "ATUALIZAÇAO EMAIL",
+      "headerRow": 2,
+      "rows": 991,
+      "headers": [
+        "STATUS",
+        "8288",
+        "NÚMERO",
+        "ANO",
+        "NOME COMPLETO ALUNO",
+        "ALUNO",
+        "8293",
+        "8294"
+      ],
+      "types": {
+        "8288": [
+          "number_or_date"
+        ],
+        "8293": [
+          "number_or_date"
+        ],
+        "8294": [
+          "number_or_date"
+        ],
+        "STATUS": [
+          "text"
+        ],
+        "NÚMERO": [
+          "number_or_date"
+        ],
+        "ANO": [
+          "text"
+        ],
+        "NOME COMPLETO ALUNO": [
+          "text"
+        ],
+        "ALUNO": [
+          "text",
+          "number_or_date"
+        ]
+      },
+      "nrCandidates": [
+        "NÚMERO"
+      ]
+    },
+    {
+      "name": "DIAS PERDIDOS 1º ANO",
+      "headerRow": 2,
+      "rows": 1001,
+      "headers": [
+        "E-mail",
+        "NUMERO",
+        "NOME",
+        "TOTAL",
+        "46055",
+        "46056",
+        "46057",
+        "46058",
+        "46059",
+        "46060",
+        "46061",
+        "46062",
+        "46063",
+        "46064",
+        "46065",
+        "46066",
+        "46067",
+        "46068",
+        "46069",
+        "46070",
+        "46071",
+        "46072",
+        "46073",
+        "46074",
+        "46075",
+        "46076",
+        "46077",
+        "46078",
+        "46079",
+        "46080",
+        "46081",
+        "46082",
+        "46083",
+        "46084",
+        "46085",
+        "46086",
+        "46087",
+        "46088",
+        "46089",
+        "46090",
+        "46091",
+        "46092",
+        "46093",
+        "46094",
+        "46095",
+        "46096",
+        "46097",
+        "46098",
+        "46099",
+        "46100",
+        "46101",
+        "46102",
+        "46103",
+        "46104",
+        "46105",
+        "46106",
+        "46107",
+        "46108",
+        "46109",
+        "46110",
+        "46111",
+        "46112",
+        "46113",
+        "46114",
+        "46115",
+        "46116",
+        "46117",
+        "46118",
+        "46119",
+        "46120",
+        "46121",
+        "46122",
+        "46123",
+        "46124",
+        "46125",
+        "46126",
+        "46127",
+        "46128",
+        "46129",
+        "46130",
+        "46131",
+        "46132",
+        "46133",
+        "46134",
+        "46135",
+        "46136",
+        "46137",
+        "46138",
+        "46139",
+        "46140",
+        "46141",
+        "46142",
+        "46143",
+        "46144",
+        "46145",
+        "46146",
+        "46147",
+        "46148",
+        "46149",
+        "46150",
+        "46151",
+        "46152",
+        "46153",
+        "46154",
+        "46155",
+        "46156",
+        "46157",
+        "46158",
+        "46159",
+        "46160",
+        "46161",
+        "46162",
+        "46163",
+        "46164",
+        "46165",
+        "46166",
+        "46167",
+        "46168",
+        "46169",
+        "46170",
+        "46171",
+        "46172",
+        "46173",
+        "46174",
+        "46175",
+        "46176",
+        "46177",
+        "46178",
+        "46179",
+        "46180",
+        "46181",
+        "46182",
+        "46183",
+        "46184",
+        "46185",
+        "46186",
+        "46187",
+        "46188",
+        "46189",
+        "46190",
+        "46191",
+        "46192",
+        "46193",
+        "46194",
+        "46195",
+        "46196",
+        "46197",
+        "46198",
+        "46199",
+        "46200",
+        "46201",
+        "46202",
+        "46203",
+        "46204",
+        "46205",
+        "46206",
+        "46207",
+        "46208",
+        "46209",
+        "46210",
+        "46211",
+        "46212",
+        "46213",
+        "46214",
+        "46215",
+        "46216",
+        "46217",
+        "46218",
+        "46219",
+        "46220",
+        "46221",
+        "46222",
+        "46223",
+        "46224",
+        "46225",
+        "46226",
+        "46227",
+        "46228",
+        "46229",
+        "46230",
+        "46231",
+        "46232",
+        "46233",
+        "46234",
+        "46235",
+        "46236",
+        "46237",
+        "46238",
+        "46239",
+        "46240",
+        "46241",
+        "46242",
+        "46243",
+        "46244",
+        "46245",
+        "46246",
+        "46247",
+        "46248",
+        "46249",
+        "46250",
+        "46251",
+        "46252",
+        "46253",
+        "46254",
+        "46255",
+        "46256",
+        "46257",
+        "46258",
+        "46259",
+        "46260",
+        "46261",
+        "46262",
+        "46263",
+        "46264",
+        "46265",
+        "46266",
+        "46267",
+        "46268",
+        "46269",
+        "46270",
+        "46271",
+        "46272",
+        "46273",
+        "46274",
+        "46275",
+        "46276",
+        "46277",
+        "46278",
+        "46279",
+        "46280",
+        "46281",
+        "46282",
+        "46283",
+        "46284",
+        "46285",
+        "46286",
+        "46287",
+        "46288",
+        "46289",
+        "46290",
+        "46291",
+        "46292",
+        "46293",
+        "46294",
+        "46295",
+        "46296",
+        "46297",
+        "46298",
+        "46299",
+        "46300",
+        "46301",
+        "46302",
+        "46303",
+        "46304",
+        "46305",
+        "46306",
+        "46307",
+        "46308",
+        "46309",
+        "46310",
+        "46311",
+        "46312",
+        "46313",
+        "46314",
+        "46315",
+        "46316",
+        "46317",
+        "46318",
+        "46319",
+        "46320",
+        "46321",
+        "46322",
+        "46323",
+        "46324",
+        "46325",
+        "46326",
+        "46327",
+        "46328",
+        "46329",
+        "46330",
+        "46331",
+        "46332",
+        "46333",
+        "46334",
+        "46335",
+        "46336",
+        "46337",
+        "46338",
+        "46339",
+        "46340",
+        "46341",
+        "46342",
+        "46343",
+        "46344",
+        "46345",
+        "46346",
+        "46347",
+        "46348",
+        "46349",
+        "46350",
+        "46351",
+        "46352",
+        "46353",
+        "46354",
+        "46355",
+        "46356",
+        "46357",
+        "46358",
+        "TOTAL",
+        "CIÊNCIA AO RESP",
+        "8614"
+      ],
+      "types": {
+        "8614": [],
+        "46055": [
+          "number_or_date"
+        ],
+        "46056": [
+          "number_or_date"
+        ],
+        "46057": [
+          "number_or_date"
+        ],
+        "46058": [
+          "number_or_date"
+        ],
+        "46059": [
+          "number_or_date"
+        ],
+        "46060": [
+          "number_or_date"
+        ],
+        "46061": [
+          "number_or_date"
+        ],
+        "46062": [
+          "number_or_date"
+        ],
+        "46063": [
+          "number_or_date"
+        ],
+        "46064": [
+          "number_or_date"
+        ],
+        "46065": [
+          "number_or_date"
+        ],
+        "46066": [
+          "number_or_date"
+        ],
+        "46067": [
+          "number_or_date"
+        ],
+        "46068": [
+          "number_or_date"
+        ],
+        "46069": [
+          "number_or_date"
+        ],
+        "46070": [
+          "number_or_date"
+        ],
+        "46071": [
+          "number_or_date"
+        ],
+        "46072": [
+          "number_or_date"
+        ],
+        "46073": [
+          "number_or_date"
+        ],
+        "46074": [
+          "number_or_date"
+        ],
+        "46075": [
+          "number_or_date"
+        ],
+        "46076": [
+          "number_or_date"
+        ],
+        "46077": [
+          "number_or_date"
+        ],
+        "46078": [
+          "number_or_date"
+        ],
+        "46079": [
+          "number_or_date"
+        ],
+        "46080": [
+          "number_or_date"
+        ],
+        "46081": [
+          "number_or_date"
+        ],
+        "46082": [
+          "number_or_date"
+        ],
+        "46083": [
+          "number_or_date"
+        ],
+        "46084": [
+          "number_or_date"
+        ],
+        "46085": [
+          "number_or_date"
+        ],
+        "46086": [
+          "number_or_date"
+        ],
+        "46087": [
+          "number_or_date"
+        ],
+        "46088": [
+          "number_or_date"
+        ],
+        "46089": [
+          "number_or_date"
+        ],
+        "46090": [
+          "number_or_date"
+        ],
+        "46091": [
+          "number_or_date"
+        ],
+        "46092": [
+          "number_or_date"
+        ],
+        "46093": [
+          "number_or_date"
+        ],
+        "46094": [
+          "number_or_date"
+        ],
+        "46095": [
+          "number_or_date"
+        ],
+        "46096": [
+          "number_or_date"
+        ],
+        "46097": [
+          "number_or_date"
+        ],
+        "46098": [
+          "number_or_date"
+        ],
+        "46099": [
+          "number_or_date"
+        ],
+        "46100": [
+          "number_or_date"
+        ],
+        "46101": [
+          "number_or_date"
+        ],
+        "46102": [
+          "number_or_date"
+        ],
+        "46103": [
+          "number_or_date"
+        ],
+        "46104": [
+          "number_or_date"
+        ],
+        "46105": [
+          "number_or_date"
+        ],
+        "46106": [
+          "number_or_date"
+        ],
+        "46107": [
+          "number_or_date"
+        ],
+        "46108": [
+          "number_or_date"
+        ],
+        "46109": [
+          "number_or_date"
+        ],
+        "46110": [
+          "number_or_date"
+        ],
+        "46111": [
+          "number_or_date"
+        ],
+        "46112": [
+          "number_or_date"
+        ],
+        "46113": [
+          "number_or_date"
+        ],
+        "46114": [
+          "number_or_date"
+        ],
+        "46115": [
+          "number_or_date"
+        ],
+        "46116": [
+          "number_or_date"
+        ],
+        "46117": [
+          "number_or_date"
+        ],
+        "46118": [
+          "number_or_date"
+        ],
+        "46119": [
+          "number_or_date"
+        ],
+        "46120": [
+          "number_or_date"
+        ],
+        "46121": [
+          "number_or_date"
+        ],
+        "46122": [
+          "number_or_date"
+        ],
+        "46123": [
+          "number_or_date"
+        ],
+        "46124": [
+          "number_or_date"
+        ],
+        "46125": [
+          "number_or_date"
+        ],
+        "46126": [
+          "number_or_date"
+        ],
+        "46127": [
+          "number_or_date"
+        ],
+        "46128": [
+          "number_or_date"
+        ],
+        "46129": [
+          "number_or_date"
+        ],
+        "46130": [
+          "number_or_date"
+        ],
+        "46131": [
+          "number_or_date"
+        ],
+        "46132": [
+          "number_or_date"
+        ],
+        "46133": [
+          "number_or_date"
+        ],
+        "46134": [
+          "number_or_date"
+        ],
+        "46135": [
+          "number_or_date"
+        ],
+        "46136": [
+          "number_or_date"
+        ],
+        "46137": [
+          "number_or_date"
+        ],
+        "46138": [
+          "number_or_date"
+        ],
+        "46139": [
+          "number_or_date"
+        ],
+        "46140": [
+          "number_or_date"
+        ],
+        "46141": [
+          "number_or_date"
+        ],
+        "46142": [
+          "number_or_date"
+        ],
+        "46143": [
+          "number_or_date"
+        ],
+        "46144": [
+          "number_or_date"
+        ],
+        "46145": [
+          "number_or_date"
+        ],
+        "46146": [
+          "number_or_date"
+        ],
+        "46147": [
+          "number_or_date"
+        ],
+        "46148": [
+          "number_or_date"
+        ],
+        "46149": [
+          "number_or_date"
+        ],
+        "46150": [
+          "number_or_date"
+        ],
+        "46151": [
+          "number_or_date"
+        ],
+        "46152": [
+          "number_or_date"
+        ],
+        "46153": [
+          "number_or_date"
+        ],
+        "46154": [
+          "number_or_date"
+        ],
+        "46155": [
+          "number_or_date"
+        ],
+        "46156": [
+          "number_or_date"
+        ],
+        "46157": [
+          "number_or_date"
+        ],
+        "46158": [
+          "number_or_date"
+        ],
+        "46159": [
+          "number_or_date"
+        ],
+        "46160": [
+          "number_or_date"
+        ],
+        "46161": [
+          "number_or_date"
+        ],
+        "46162": [
+          "number_or_date"
+        ],
+        "46163": [
+          "number_or_date"
+        ],
+        "46164": [
+          "number_or_date"
+        ],
+        "46165": [
+          "number_or_date"
+        ],
+        "46166": [
+          "number_or_date"
+        ],
+        "46167": [
+          "number_or_date"
+        ],
+        "46168": [
+          "number_or_date"
+        ],
+        "46169": [
+          "number_or_date"
+        ],
+        "46170": [
+          "number_or_date"
+        ],
+        "46171": [
+          "number_or_date"
+        ],
+        "46172": [
+          "number_or_date"
+        ],
+        "46173": [
+          "number_or_date"
+        ],
+        "46174": [
+          "number_or_date"
+        ],
+        "46175": [
+          "number_or_date"
+        ],
+        "46176": [
+          "number_or_date"
+        ],
+        "46177": [
+          "number_or_date"
+        ],
+        "46178": [
+          "number_or_date"
+        ],
+        "46179": [
+          "number_or_date"
+        ],
+        "46180": [
+          "number_or_date"
+        ],
+        "46181": [
+          "number_or_date"
+        ],
+        "46182": [
+          "number_or_date"
+        ],
+        "46183": [
+          "number_or_date"
+        ],
+        "46184": [
+          "number_or_date"
+        ],
+        "46185": [
+          "number_or_date"
+        ],
+        "46186": [
+          "number_or_date"
+        ],
+        "46187": [
+          "number_or_date"
+        ],
+        "46188": [
+          "number_or_date"
+        ],
+        "46189": [
+          "number_or_date"
+        ],
+        "46190": [
+          "number_or_date"
+        ],
+        "46191": [
+          "number_or_date"
+        ],
+        "46192": [
+          "number_or_date"
+        ],
+        "46193": [
+          "number_or_date"
+        ],
+        "46194": [
+          "number_or_date"
+        ],
+        "46195": [
+          "number_or_date"
+        ],
+        "46196": [
+          "number_or_date"
+        ],
+        "46197": [
+          "number_or_date"
+        ],
+        "46198": [
+          "number_or_date"
+        ],
+        "46199": [
+          "number_or_date"
+        ],
+        "46200": [
+          "number_or_date"
+        ],
+        "46201": [
+          "number_or_date"
+        ],
+        "46202": [
+          "number_or_date"
+        ],
+        "46203": [
+          "number_or_date"
+        ],
+        "46204": [
+          "number_or_date"
+        ],
+        "46205": [
+          "number_or_date"
+        ],
+        "46206": [
+          "number_or_date"
+        ],
+        "46207": [
+          "number_or_date"
+        ],
+        "46208": [
+          "number_or_date"
+        ],
+        "46209": [
+          "number_or_date"
+        ],
+        "46210": [
+          "number_or_date"
+        ],
+        "46211": [
+          "number_or_date"
+        ],
+        "46212": [
+          "number_or_date"
+        ],
+        "46213": [
+          "number_or_date"
+        ],
+        "46214": [
+          "number_or_date"
+        ],
+        "46215": [
+          "number_or_date"
+        ],
+        "46216": [
+          "number_or_date"
+        ],
+        "46217": [
+          "number_or_date"
+        ],
+        "46218": [
+          "number_or_date"
+        ],
+        "46219": [
+          "number_or_date"
+        ],
+        "46220": [
+          "number_or_date"
+        ],
+        "46221": [
+          "number_or_date"
+        ],
+        "46222": [
+          "number_or_date"
+        ],
+        "46223": [
+          "number_or_date"
+        ],
+        "46224": [
+          "number_or_date"
+        ],
+        "46225": [
+          "number_or_date"
+        ],
+        "46226": [
+          "number_or_date"
+        ],
+        "46227": [
+          "number_or_date"
+        ],
+        "46228": [
+          "number_or_date"
+        ],
+        "46229": [
+          "number_or_date"
+        ],
+        "46230": [
+          "number_or_date"
+        ],
+        "46231": [
+          "number_or_date"
+        ],
+        "46232": [
+          "number_or_date"
+        ],
+        "46233": [
+          "number_or_date"
+        ],
+        "46234": [
+          "number_or_date"
+        ],
+        "46235": [
+          "number_or_date"
+        ],
+        "46236": [
+          "number_or_date"
+        ],
+        "46237": [
+          "number_or_date"
+        ],
+        "46238": [
+          "number_or_date"
+        ],
+        "46239": [
+          "number_or_date"
+        ],
+        "46240": [
+          "number_or_date"
+        ],
+        "46241": [
+          "number_or_date"
+        ],
+        "46242": [
+          "number_or_date"
+        ],
+        "46243": [
+          "number_or_date"
+        ],
+        "46244": [
+          "number_or_date"
+        ],
+        "46245": [
+          "number_or_date"
+        ],
+        "46246": [
+          "number_or_date"
+        ],
+        "46247": [
+          "number_or_date"
+        ],
+        "46248": [
+          "number_or_date"
+        ],
+        "46249": [
+          "number_or_date"
+        ],
+        "46250": [
+          "number_or_date"
+        ],
+        "46251": [
+          "number_or_date"
+        ],
+        "46252": [
+          "number_or_date"
+        ],
+        "46253": [
+          "number_or_date"
+        ],
+        "46254": [
+          "number_or_date"
+        ],
+        "46255": [
+          "number_or_date"
+        ],
+        "46256": [
+          "number_or_date"
+        ],
+        "46257": [
+          "number_or_date"
+        ],
+        "46258": [
+          "number_or_date"
+        ],
+        "46259": [
+          "number_or_date"
+        ],
+        "46260": [
+          "number_or_date"
+        ],
+        "46261": [
+          "number_or_date"
+        ],
+        "46262": [
+          "number_or_date"
+        ],
+        "46263": [
+          "number_or_date"
+        ],
+        "46264": [
+          "number_or_date"
+        ],
+        "46265": [
+          "number_or_date"
+        ],
+        "46266": [
+          "number_or_date"
+        ],
+        "46267": [
+          "number_or_date"
+        ],
+        "46268": [
+          "number_or_date"
+        ],
+        "46269": [
+          "number_or_date"
+        ],
+        "46270": [
+          "number_or_date"
+        ],
+        "46271": [
+          "number_or_date"
+        ],
+        "46272": [
+          "number_or_date"
+        ],
+        "46273": [
+          "number_or_date"
+        ],
+        "46274": [
+          "number_or_date"
+        ],
+        "46275": [
+          "number_or_date"
+        ],
+        "46276": [
+          "number_or_date"
+        ],
+        "46277": [
+          "number_or_date"
+        ],
+        "46278": [
+          "number_or_date"
+        ],
+        "46279": [
+          "number_or_date"
+        ],
+        "46280": [
+          "number_or_date"
+        ],
+        "46281": [
+          "number_or_date"
+        ],
+        "46282": [
+          "number_or_date"
+        ],
+        "46283": [
+          "number_or_date"
+        ],
+        "46284": [
+          "number_or_date"
+        ],
+        "46285": [
+          "number_or_date"
+        ],
+        "46286": [
+          "number_or_date"
+        ],
+        "46287": [
+          "number_or_date"
+        ],
+        "46288": [
+          "number_or_date"
+        ],
+        "46289": [
+          "number_or_date"
+        ],
+        "46290": [
+          "number_or_date"
+        ],
+        "46291": [
+          "number_or_date"
+        ],
+        "46292": [
+          "number_or_date"
+        ],
+        "46293": [
+          "number_or_date"
+        ],
+        "46294": [
+          "number_or_date"
+        ],
+        "46295": [
+          "number_or_date"
+        ],
+        "46296": [
+          "number_or_date"
+        ],
+        "46297": [
+          "number_or_date"
+        ],
+        "46298": [
+          "number_or_date"
+        ],
+        "46299": [
+          "number_or_date"
+        ],
+        "46300": [
+          "number_or_date"
+        ],
+        "46301": [
+          "number_or_date"
+        ],
+        "46302": [
+          "number_or_date"
+        ],
+        "46303": [
+          "number_or_date"
+        ],
+        "46304": [
+          "number_or_date"
+        ],
+        "46305": [
+          "number_or_date"
+        ],
+        "46306": [
+          "number_or_date"
+        ],
+        "46307": [
+          "number_or_date"
+        ],
+        "46308": [
+          "number_or_date"
+        ],
+        "46309": [
+          "number_or_date"
+        ],
+        "46310": [
+          "number_or_date"
+        ],
+        "46311": [
+          "number_or_date"
+        ],
+        "46312": [
+          "number_or_date"
+        ],
+        "46313": [
+          "number_or_date"
+        ],
+        "46314": [
+          "number_or_date"
+        ],
+        "46315": [
+          "number_or_date"
+        ],
+        "46316": [
+          "number_or_date"
+        ],
+        "46317": [
+          "number_or_date"
+        ],
+        "46318": [
+          "number_or_date"
+        ],
+        "46319": [
+          "number_or_date"
+        ],
+        "46320": [
+          "number_or_date"
+        ],
+        "46321": [
+          "number_or_date"
+        ],
+        "46322": [
+          "number_or_date"
+        ],
+        "46323": [
+          "number_or_date"
+        ],
+        "46324": [
+          "number_or_date"
+        ],
+        "46325": [
+          "number_or_date"
+        ],
+        "46326": [
+          "number_or_date"
+        ],
+        "46327": [
+          "number_or_date"
+        ],
+        "46328": [
+          "number_or_date"
+        ],
+        "46329": [
+          "number_or_date"
+        ],
+        "46330": [
+          "number_or_date"
+        ],
+        "46331": [
+          "number_or_date"
+        ],
+        "46332": [
+          "number_or_date"
+        ],
+        "46333": [
+          "number_or_date"
+        ],
+        "46334": [
+          "number_or_date"
+        ],
+        "46335": [
+          "number_or_date"
+        ],
+        "46336": [
+          "number_or_date"
+        ],
+        "46337": [
+          "number_or_date"
+        ],
+        "46338": [
+          "number_or_date"
+        ],
+        "46339": [
+          "number_or_date"
+        ],
+        "46340": [
+          "number_or_date"
+        ],
+        "46341": [
+          "number_or_date"
+        ],
+        "46342": [
+          "number_or_date"
+        ],
+        "46343": [
+          "number_or_date"
+        ],
+        "46344": [
+          "number_or_date"
+        ],
+        "46345": [
+          "number_or_date"
+        ],
+        "46346": [
+          "number_or_date"
+        ],
+        "46347": [
+          "number_or_date"
+        ],
+        "46348": [
+          "number_or_date"
+        ],
+        "46349": [
+          "number_or_date"
+        ],
+        "46350": [
+          "number_or_date"
+        ],
+        "46351": [
+          "number_or_date"
+        ],
+        "46352": [
+          "number_or_date"
+        ],
+        "46353": [
+          "number_or_date"
+        ],
+        "46354": [
+          "number_or_date"
+        ],
+        "46355": [
+          "number_or_date"
+        ],
+        "46356": [
+          "number_or_date"
+        ],
+        "46357": [
+          "number_or_date"
+        ],
+        "46358": [
+          "number_or_date"
+        ],
+        "E-mail": [
+          "number_or_date",
+          "text"
+        ],
+        "NUMERO": [
+          "number_or_date",
+          "text"
+        ],
+        "NOME": [
+          "text"
+        ],
+        "TOTAL": [
+          "number_or_date"
+        ],
+        "CIÊNCIA AO RESP": []
+      },
+      "nrCandidates": [
+        "NUMERO"
+      ]
+    },
+    {
+      "name": "DIAS PERDIDOS 2º ANO",
+      "headerRow": 2,
+      "rows": 991,
+      "headers": [
+        "NUMERO",
+        "NOME",
+        "TOTAL",
+        "46055",
+        "46056",
+        "46057",
+        "46058",
+        "46059",
+        "46060",
+        "46061",
+        "46062",
+        "46063",
+        "46064",
+        "46065",
+        "46066",
+        "46067",
+        "46068",
+        "46069",
+        "46070",
+        "46071",
+        "46072",
+        "46073",
+        "46074",
+        "46075",
+        "46076",
+        "46077",
+        "46078",
+        "46079",
+        "46080",
+        "46081",
+        "46082",
+        "46083",
+        "46084",
+        "46085",
+        "46086",
+        "46087",
+        "46088",
+        "46089",
+        "46090",
+        "46091",
+        "46092",
+        "46093",
+        "46094",
+        "46095",
+        "46096",
+        "46097",
+        "46098",
+        "46099",
+        "46100",
+        "46101",
+        "46102",
+        "46103",
+        "46104",
+        "46105",
+        "46106",
+        "46107",
+        "46108",
+        "46109",
+        "46110",
+        "46111",
+        "46112",
+        "46113",
+        "46114",
+        "46115",
+        "46116",
+        "46117",
+        "46118",
+        "46119",
+        "46120",
+        "46121",
+        "46122",
+        "46123",
+        "46124",
+        "46125",
+        "46126",
+        "46127",
+        "46128",
+        "46129",
+        "46130",
+        "46131",
+        "46132",
+        "46133",
+        "46134",
+        "46135",
+        "46136",
+        "46137",
+        "46138",
+        "46139",
+        "46140",
+        "46141",
+        "46142",
+        "46143",
+        "46144",
+        "46145",
+        "46146",
+        "46147",
+        "46148",
+        "46149",
+        "46150",
+        "46151",
+        "46152",
+        "46153",
+        "46154",
+        "46155",
+        "46156",
+        "46157",
+        "46158",
+        "46159",
+        "46160",
+        "46161",
+        "46162",
+        "46163",
+        "46164",
+        "46165",
+        "46166",
+        "46167",
+        "46168",
+        "46169",
+        "46170",
+        "46171",
+        "46172",
+        "46173",
+        "46174",
+        "46175",
+        "46176",
+        "46177",
+        "46178",
+        "46179",
+        "46180",
+        "46181",
+        "46182",
+        "46183",
+        "46184",
+        "46185",
+        "46186",
+        "46187",
+        "46188",
+        "46189",
+        "46190",
+        "46191",
+        "46192",
+        "46193",
+        "46194",
+        "46195",
+        "46196",
+        "46197",
+        "46198",
+        "46199",
+        "46200",
+        "46201",
+        "46202",
+        "46203",
+        "46204",
+        "46205",
+        "46206",
+        "46207",
+        "46208",
+        "46209",
+        "46210",
+        "46211",
+        "46212",
+        "46213",
+        "46214",
+        "46215",
+        "46216",
+        "46217",
+        "46218",
+        "46219",
+        "46220",
+        "46221",
+        "46222",
+        "46223",
+        "46224",
+        "46225",
+        "46226",
+        "46227",
+        "46228",
+        "46229",
+        "46230",
+        "46231",
+        "46232",
+        "46233",
+        "46234",
+        "46235",
+        "46236",
+        "46237",
+        "46238",
+        "46239",
+        "46240",
+        "46241",
+        "46242",
+        "46243",
+        "46244",
+        "46245",
+        "46246",
+        "46247",
+        "46248",
+        "46249",
+        "46250",
+        "46251",
+        "46252",
+        "46253",
+        "46254",
+        "46255",
+        "46256",
+        "46257",
+        "46258",
+        "46259",
+        "46260",
+        "46261",
+        "46262",
+        "46263",
+        "46264",
+        "46265",
+        "46266",
+        "46267",
+        "46268",
+        "46269",
+        "46270",
+        "46271",
+        "46272",
+        "46273",
+        "46274",
+        "46275",
+        "46276",
+        "46277",
+        "46278",
+        "46279",
+        "46280",
+        "46281",
+        "46282",
+        "46283",
+        "46284",
+        "46285",
+        "46286",
+        "46287",
+        "46288",
+        "46289",
+        "46290",
+        "46291",
+        "46292",
+        "46293",
+        "46294",
+        "46295",
+        "46296",
+        "46297",
+        "46298",
+        "46299",
+        "46300",
+        "46301",
+        "46302",
+        "46303",
+        "46304",
+        "46305",
+        "46306",
+        "46307",
+        "46308",
+        "46309",
+        "46310",
+        "46311",
+        "46312",
+        "46313",
+        "46314",
+        "46315",
+        "46316",
+        "46317",
+        "46318",
+        "46319",
+        "46320",
+        "46321",
+        "46322",
+        "46323",
+        "46324",
+        "46325",
+        "46326",
+        "46327",
+        "46328",
+        "46329",
+        "46330",
+        "46331",
+        "46332",
+        "46333",
+        "46334",
+        "46335",
+        "46336",
+        "46337",
+        "46338",
+        "46339",
+        "46340",
+        "46341",
+        "46342",
+        "46343",
+        "46344",
+        "46345",
+        "46346",
+        "46347",
+        "46348",
+        "46349",
+        "46350",
+        "46351",
+        "46352",
+        "46353",
+        "46354",
+        "46355",
+        "46356",
+        "46357",
+        "46358",
+        "TOTAL",
+        "CIÊNCIA AO RESP",
+        "8614"
+      ],
+      "types": {
+        "8614": [
+          "number_or_date"
+        ],
+        "46055": [
+          "number_or_date"
+        ],
+        "46056": [
+          "number_or_date"
+        ],
+        "46057": [
+          "number_or_date"
+        ],
+        "46058": [
+          "number_or_date"
+        ],
+        "46059": [
+          "number_or_date"
+        ],
+        "46060": [
+          "number_or_date"
+        ],
+        "46061": [
+          "number_or_date"
+        ],
+        "46062": [
+          "number_or_date"
+        ],
+        "46063": [
+          "number_or_date"
+        ],
+        "46064": [
+          "number_or_date"
+        ],
+        "46065": [
+          "number_or_date"
+        ],
+        "46066": [
+          "number_or_date"
+        ],
+        "46067": [
+          "number_or_date"
+        ],
+        "46068": [
+          "number_or_date"
+        ],
+        "46069": [
+          "number_or_date"
+        ],
+        "46070": [
+          "number_or_date"
+        ],
+        "46071": [
+          "number_or_date"
+        ],
+        "46072": [
+          "number_or_date"
+        ],
+        "46073": [
+          "number_or_date"
+        ],
+        "46074": [
+          "number_or_date"
+        ],
+        "46075": [
+          "number_or_date"
+        ],
+        "46076": [
+          "number_or_date"
+        ],
+        "46077": [
+          "number_or_date"
+        ],
+        "46078": [
+          "number_or_date"
+        ],
+        "46079": [
+          "number_or_date"
+        ],
+        "46080": [
+          "number_or_date"
+        ],
+        "46081": [
+          "number_or_date"
+        ],
+        "46082": [
+          "number_or_date"
+        ],
+        "46083": [
+          "number_or_date"
+        ],
+        "46084": [
+          "number_or_date"
+        ],
+        "46085": [
+          "number_or_date"
+        ],
+        "46086": [
+          "number_or_date"
+        ],
+        "46087": [
+          "number_or_date"
+        ],
+        "46088": [
+          "number_or_date"
+        ],
+        "46089": [
+          "number_or_date"
+        ],
+        "46090": [
+          "number_or_date"
+        ],
+        "46091": [
+          "number_or_date"
+        ],
+        "46092": [
+          "number_or_date"
+        ],
+        "46093": [
+          "number_or_date"
+        ],
+        "46094": [
+          "number_or_date"
+        ],
+        "46095": [
+          "number_or_date"
+        ],
+        "46096": [
+          "number_or_date"
+        ],
+        "46097": [
+          "number_or_date"
+        ],
+        "46098": [
+          "number_or_date"
+        ],
+        "46099": [
+          "number_or_date"
+        ],
+        "46100": [
+          "number_or_date"
+        ],
+        "46101": [
+          "number_or_date"
+        ],
+        "46102": [
+          "number_or_date"
+        ],
+        "46103": [
+          "number_or_date"
+        ],
+        "46104": [
+          "number_or_date"
+        ],
+        "46105": [
+          "number_or_date"
+        ],
+        "46106": [
+          "number_or_date"
+        ],
+        "46107": [
+          "number_or_date"
+        ],
+        "46108": [
+          "number_or_date"
+        ],
+        "46109": [
+          "number_or_date"
+        ],
+        "46110": [
+          "number_or_date"
+        ],
+        "46111": [
+          "number_or_date"
+        ],
+        "46112": [
+          "number_or_date"
+        ],
+        "46113": [
+          "number_or_date"
+        ],
+        "46114": [
+          "number_or_date"
+        ],
+        "46115": [
+          "number_or_date"
+        ],
+        "46116": [
+          "number_or_date"
+        ],
+        "46117": [
+          "number_or_date"
+        ],
+        "46118": [
+          "number_or_date"
+        ],
+        "46119": [
+          "number_or_date"
+        ],
+        "46120": [
+          "number_or_date"
+        ],
+        "46121": [
+          "number_or_date"
+        ],
+        "46122": [
+          "number_or_date"
+        ],
+        "46123": [
+          "number_or_date"
+        ],
+        "46124": [
+          "number_or_date"
+        ],
+        "46125": [
+          "number_or_date"
+        ],
+        "46126": [
+          "number_or_date"
+        ],
+        "46127": [
+          "number_or_date"
+        ],
+        "46128": [
+          "number_or_date"
+        ],
+        "46129": [
+          "number_or_date"
+        ],
+        "46130": [
+          "number_or_date"
+        ],
+        "46131": [
+          "number_or_date"
+        ],
+        "46132": [
+          "number_or_date"
+        ],
+        "46133": [
+          "number_or_date"
+        ],
+        "46134": [
+          "number_or_date"
+        ],
+        "46135": [
+          "number_or_date"
+        ],
+        "46136": [
+          "number_or_date"
+        ],
+        "46137": [
+          "number_or_date"
+        ],
+        "46138": [
+          "number_or_date"
+        ],
+        "46139": [
+          "number_or_date"
+        ],
+        "46140": [
+          "number_or_date"
+        ],
+        "46141": [
+          "number_or_date"
+        ],
+        "46142": [
+          "number_or_date"
+        ],
+        "46143": [
+          "number_or_date"
+        ],
+        "46144": [
+          "number_or_date"
+        ],
+        "46145": [
+          "number_or_date"
+        ],
+        "46146": [
+          "number_or_date"
+        ],
+        "46147": [
+          "number_or_date"
+        ],
+        "46148": [
+          "number_or_date"
+        ],
+        "46149": [
+          "number_or_date"
+        ],
+        "46150": [
+          "number_or_date"
+        ],
+        "46151": [
+          "number_or_date"
+        ],
+        "46152": [
+          "number_or_date"
+        ],
+        "46153": [
+          "number_or_date"
+        ],
+        "46154": [
+          "number_or_date"
+        ],
+        "46155": [
+          "number_or_date"
+        ],
+        "46156": [
+          "number_or_date"
+        ],
+        "46157": [
+          "number_or_date"
+        ],
+        "46158": [
+          "number_or_date"
+        ],
+        "46159": [
+          "number_or_date"
+        ],
+        "46160": [
+          "number_or_date"
+        ],
+        "46161": [
+          "number_or_date"
+        ],
+        "46162": [
+          "number_or_date"
+        ],
+        "46163": [
+          "number_or_date"
+        ],
+        "46164": [
+          "number_or_date"
+        ],
+        "46165": [
+          "number_or_date"
+        ],
+        "46166": [
+          "number_or_date"
+        ],
+        "46167": [
+          "number_or_date"
+        ],
+        "46168": [
+          "number_or_date"
+        ],
+        "46169": [
+          "number_or_date"
+        ],
+        "46170": [
+          "number_or_date"
+        ],
+        "46171": [
+          "number_or_date"
+        ],
+        "46172": [
+          "number_or_date"
+        ],
+        "46173": [
+          "number_or_date"
+        ],
+        "46174": [
+          "number_or_date"
+        ],
+        "46175": [
+          "number_or_date"
+        ],
+        "46176": [
+          "number_or_date"
+        ],
+        "46177": [
+          "number_or_date"
+        ],
+        "46178": [
+          "number_or_date"
+        ],
+        "46179": [
+          "number_or_date"
+        ],
+        "46180": [
+          "number_or_date"
+        ],
+        "46181": [
+          "number_or_date"
+        ],
+        "46182": [
+          "number_or_date"
+        ],
+        "46183": [
+          "number_or_date"
+        ],
+        "46184": [
+          "number_or_date"
+        ],
+        "46185": [
+          "number_or_date"
+        ],
+        "46186": [
+          "number_or_date"
+        ],
+        "46187": [
+          "number_or_date"
+        ],
+        "46188": [
+          "number_or_date"
+        ],
+        "46189": [
+          "number_or_date"
+        ],
+        "46190": [
+          "number_or_date"
+        ],
+        "46191": [
+          "number_or_date"
+        ],
+        "46192": [
+          "number_or_date"
+        ],
+        "46193": [
+          "number_or_date"
+        ],
+        "46194": [
+          "number_or_date"
+        ],
+        "46195": [
+          "number_or_date"
+        ],
+        "46196": [
+          "number_or_date"
+        ],
+        "46197": [
+          "number_or_date"
+        ],
+        "46198": [
+          "number_or_date"
+        ],
+        "46199": [
+          "number_or_date"
+        ],
+        "46200": [
+          "number_or_date"
+        ],
+        "46201": [
+          "number_or_date"
+        ],
+        "46202": [
+          "number_or_date"
+        ],
+        "46203": [
+          "number_or_date"
+        ],
+        "46204": [
+          "number_or_date"
+        ],
+        "46205": [
+          "number_or_date"
+        ],
+        "46206": [
+          "number_or_date"
+        ],
+        "46207": [
+          "number_or_date"
+        ],
+        "46208": [
+          "number_or_date"
+        ],
+        "46209": [
+          "number_or_date"
+        ],
+        "46210": [
+          "number_or_date"
+        ],
+        "46211": [
+          "number_or_date"
+        ],
+        "46212": [
+          "number_or_date"
+        ],
+        "46213": [
+          "number_or_date"
+        ],
+        "46214": [
+          "number_or_date"
+        ],
+        "46215": [
+          "number_or_date"
+        ],
+        "46216": [
+          "number_or_date"
+        ],
+        "46217": [
+          "number_or_date"
+        ],
+        "46218": [
+          "number_or_date"
+        ],
+        "46219": [
+          "number_or_date"
+        ],
+        "46220": [
+          "number_or_date"
+        ],
+        "46221": [
+          "number_or_date"
+        ],
+        "46222": [
+          "number_or_date"
+        ],
+        "46223": [
+          "number_or_date"
+        ],
+        "46224": [
+          "number_or_date"
+        ],
+        "46225": [
+          "number_or_date"
+        ],
+        "46226": [
+          "number_or_date"
+        ],
+        "46227": [
+          "number_or_date"
+        ],
+        "46228": [
+          "number_or_date"
+        ],
+        "46229": [
+          "number_or_date"
+        ],
+        "46230": [
+          "number_or_date"
+        ],
+        "46231": [
+          "number_or_date"
+        ],
+        "46232": [
+          "number_or_date"
+        ],
+        "46233": [
+          "number_or_date"
+        ],
+        "46234": [
+          "number_or_date"
+        ],
+        "46235": [
+          "number_or_date"
+        ],
+        "46236": [
+          "number_or_date"
+        ],
+        "46237": [
+          "number_or_date"
+        ],
+        "46238": [
+          "number_or_date"
+        ],
+        "46239": [
+          "number_or_date"
+        ],
+        "46240": [
+          "number_or_date"
+        ],
+        "46241": [
+          "number_or_date"
+        ],
+        "46242": [
+          "number_or_date"
+        ],
+        "46243": [
+          "number_or_date"
+        ],
+        "46244": [
+          "number_or_date"
+        ],
+        "46245": [
+          "number_or_date"
+        ],
+        "46246": [
+          "number_or_date"
+        ],
+        "46247": [
+          "number_or_date"
+        ],
+        "46248": [
+          "number_or_date"
+        ],
+        "46249": [
+          "number_or_date",
+          "text"
+        ],
+        "46250": [
+          "number_or_date",
+          "text"
+        ],
+        "46251": [
+          "number_or_date"
+        ],
+        "46252": [
+          "number_or_date"
+        ],
+        "46253": [
+          "number_or_date"
+        ],
+        "46254": [
+          "number_or_date"
+        ],
+        "46255": [
+          "number_or_date"
+        ],
+        "46256": [
+          "number_or_date"
+        ],
+        "46257": [
+          "number_or_date"
+        ],
+        "46258": [
+          "number_or_date"
+        ],
+        "46259": [
+          "number_or_date"
+        ],
+        "46260": [
+          "number_or_date"
+        ],
+        "46261": [
+          "number_or_date"
+        ],
+        "46262": [
+          "number_or_date"
+        ],
+        "46263": [
+          "number_or_date"
+        ],
+        "46264": [
+          "number_or_date"
+        ],
+        "46265": [
+          "number_or_date"
+        ],
+        "46266": [
+          "number_or_date"
+        ],
+        "46267": [
+          "number_or_date"
+        ],
+        "46268": [
+          "number_or_date"
+        ],
+        "46269": [
+          "number_or_date"
+        ],
+        "46270": [
+          "number_or_date"
+        ],
+        "46271": [
+          "number_or_date"
+        ],
+        "46272": [
+          "number_or_date"
+        ],
+        "46273": [
+          "number_or_date"
+        ],
+        "46274": [
+          "number_or_date"
+        ],
+        "46275": [
+          "number_or_date"
+        ],
+        "46276": [
+          "number_or_date"
+        ],
+        "46277": [
+          "number_or_date"
+        ],
+        "46278": [
+          "number_or_date"
+        ],
+        "46279": [
+          "number_or_date"
+        ],
+        "46280": [
+          "number_or_date"
+        ],
+        "46281": [
+          "number_or_date"
+        ],
+        "46282": [
+          "number_or_date"
+        ],
+        "46283": [
+          "number_or_date"
+        ],
+        "46284": [
+          "number_or_date"
+        ],
+        "46285": [
+          "number_or_date"
+        ],
+        "46286": [
+          "number_or_date"
+        ],
+        "46287": [
+          "number_or_date"
+        ],
+        "46288": [
+          "number_or_date"
+        ],
+        "46289": [
+          "number_or_date"
+        ],
+        "46290": [
+          "number_or_date"
+        ],
+        "46291": [
+          "number_or_date"
+        ],
+        "46292": [
+          "number_or_date"
+        ],
+        "46293": [
+          "number_or_date"
+        ],
+        "46294": [
+          "number_or_date"
+        ],
+        "46295": [
+          "number_or_date"
+        ],
+        "46296": [
+          "number_or_date"
+        ],
+        "46297": [
+          "number_or_date"
+        ],
+        "46298": [
+          "number_or_date"
+        ],
+        "46299": [
+          "number_or_date"
+        ],
+        "46300": [
+          "number_or_date"
+        ],
+        "46301": [
+          "number_or_date"
+        ],
+        "46302": [
+          "number_or_date"
+        ],
+        "46303": [
+          "number_or_date"
+        ],
+        "46304": [
+          "number_or_date"
+        ],
+        "46305": [
+          "number_or_date"
+        ],
+        "46306": [
+          "number_or_date"
+        ],
+        "46307": [
+          "number_or_date"
+        ],
+        "46308": [
+          "number_or_date"
+        ],
+        "46309": [
+          "number_or_date"
+        ],
+        "46310": [
+          "number_or_date"
+        ],
+        "46311": [
+          "number_or_date"
+        ],
+        "46312": [
+          "number_or_date"
+        ],
+        "46313": [
+          "number_or_date"
+        ],
+        "46314": [
+          "number_or_date"
+        ],
+        "46315": [
+          "number_or_date"
+        ],
+        "46316": [
+          "number_or_date"
+        ],
+        "46317": [
+          "number_or_date"
+        ],
+        "46318": [
+          "number_or_date"
+        ],
+        "46319": [
+          "number_or_date"
+        ],
+        "46320": [
+          "number_or_date"
+        ],
+        "46321": [
+          "number_or_date"
+        ],
+        "46322": [
+          "number_or_date"
+        ],
+        "46323": [
+          "number_or_date"
+        ],
+        "46324": [
+          "number_or_date"
+        ],
+        "46325": [
+          "number_or_date"
+        ],
+        "46326": [
+          "number_or_date"
+        ],
+        "46327": [
+          "number_or_date"
+        ],
+        "46328": [
+          "number_or_date"
+        ],
+        "46329": [
+          "number_or_date"
+        ],
+        "46330": [
+          "number_or_date"
+        ],
+        "46331": [
+          "number_or_date"
+        ],
+        "46332": [
+          "number_or_date"
+        ],
+        "46333": [
+          "number_or_date"
+        ],
+        "46334": [
+          "number_or_date"
+        ],
+        "46335": [
+          "number_or_date"
+        ],
+        "46336": [
+          "number_or_date"
+        ],
+        "46337": [
+          "number_or_date"
+        ],
+        "46338": [
+          "number_or_date"
+        ],
+        "46339": [
+          "number_or_date"
+        ],
+        "46340": [
+          "number_or_date"
+        ],
+        "46341": [
+          "number_or_date"
+        ],
+        "46342": [
+          "number_or_date"
+        ],
+        "46343": [
+          "number_or_date"
+        ],
+        "46344": [
+          "number_or_date"
+        ],
+        "46345": [
+          "number_or_date"
+        ],
+        "46346": [
+          "number_or_date"
+        ],
+        "46347": [
+          "number_or_date"
+        ],
+        "46348": [
+          "number_or_date"
+        ],
+        "46349": [
+          "number_or_date"
+        ],
+        "46350": [
+          "number_or_date"
+        ],
+        "46351": [
+          "number_or_date"
+        ],
+        "46352": [
+          "number_or_date"
+        ],
+        "46353": [
+          "number_or_date"
+        ],
+        "46354": [
+          "number_or_date"
+        ],
+        "46355": [
+          "number_or_date"
+        ],
+        "46356": [
+          "number_or_date"
+        ],
+        "46357": [
+          "number_or_date"
+        ],
+        "46358": [
+          "number_or_date"
+        ],
+        "NUMERO": [
+          "number_or_date",
+          "text"
+        ],
+        "NOME": [
+          "text"
+        ],
+        "TOTAL": [
+          "number_or_date",
+          "text"
+        ],
+        "CIÊNCIA AO RESP": [
+          "number_or_date",
+          "text"
+        ]
+      },
+      "nrCandidates": [
+        "NUMERO"
+      ]
+    },
+    {
+      "name": "DIAS PERDIDOS 3º ANO",
+      "headerRow": 2,
+      "rows": 975,
+      "headers": [
+        "NUMERO",
+        "NOME",
+        "TOTAL",
+        "46055",
+        "46056",
+        "46057",
+        "46058",
+        "46059",
+        "46060",
+        "46061",
+        "46062",
+        "46063",
+        "46064",
+        "46065",
+        "46066",
+        "46067",
+        "46068",
+        "46069",
+        "46070",
+        "46071",
+        "46072",
+        "46073",
+        "46074",
+        "46075",
+        "46076",
+        "46077",
+        "46078",
+        "46079",
+        "46080",
+        "46081",
+        "46082",
+        "46083",
+        "46084",
+        "46085",
+        "46086",
+        "46087",
+        "46088",
+        "46089",
+        "46090",
+        "46091",
+        "46092",
+        "46093",
+        "46094",
+        "46095",
+        "46096",
+        "46097",
+        "46098",
+        "46099",
+        "46100",
+        "46101",
+        "46102",
+        "46103",
+        "46104",
+        "46105",
+        "46106",
+        "46107",
+        "46108",
+        "46109",
+        "46110",
+        "46111",
+        "46112",
+        "46113",
+        "46114",
+        "46115",
+        "46116",
+        "46117",
+        "46118",
+        "46119",
+        "46120",
+        "46121",
+        "46122",
+        "46123",
+        "46124",
+        "46125",
+        "46126",
+        "46127",
+        "46128",
+        "46129",
+        "46130",
+        "46131",
+        "46132",
+        "46133",
+        "46134",
+        "46135",
+        "46136",
+        "46137",
+        "46138",
+        "46139",
+        "46140",
+        "46141",
+        "46142",
+        "46143",
+        "46144",
+        "46145",
+        "46146",
+        "46147",
+        "46148",
+        "46149",
+        "46150",
+        "46151",
+        "46152",
+        "46153",
+        "46154",
+        "46155",
+        "46156",
+        "46157",
+        "46158",
+        "46159",
+        "46160",
+        "46161",
+        "46162",
+        "46163",
+        "46164",
+        "46165",
+        "46166",
+        "46167",
+        "46168",
+        "46169",
+        "46170",
+        "46171",
+        "46172",
+        "46173",
+        "46174",
+        "46175",
+        "46176",
+        "46177",
+        "46178",
+        "46179",
+        "46180",
+        "46181",
+        "46182",
+        "46183",
+        "46184",
+        "46185",
+        "46186",
+        "46187",
+        "46188",
+        "46189",
+        "46190",
+        "46191",
+        "46192",
+        "46193",
+        "46194",
+        "46195",
+        "46196",
+        "46197",
+        "46198",
+        "46199",
+        "46200",
+        "46201",
+        "46202",
+        "46203",
+        "46204",
+        "46205",
+        "46206",
+        "46207",
+        "46208",
+        "46209",
+        "46210",
+        "46211",
+        "46212",
+        "46213",
+        "46214",
+        "46215",
+        "46216",
+        "46217",
+        "46218",
+        "46219",
+        "46220",
+        "46221",
+        "46222",
+        "46223",
+        "46224",
+        "46225",
+        "46226",
+        "46227",
+        "46228",
+        "46229",
+        "46230",
+        "46231",
+        "46232",
+        "46233",
+        "46234",
+        "46235",
+        "46236",
+        "46237",
+        "46238",
+        "46239",
+        "46240",
+        "46241",
+        "46242",
+        "46243",
+        "46244",
+        "46245",
+        "46246",
+        "46247",
+        "46248",
+        "46249",
+        "46250",
+        "46251",
+        "46252",
+        "46253",
+        "46254",
+        "46255",
+        "46256",
+        "46257",
+        "46258",
+        "46259",
+        "46260",
+        "46261",
+        "46262",
+        "46263",
+        "46264",
+        "46265",
+        "46266",
+        "46267",
+        "46268",
+        "46269",
+        "46270",
+        "46271",
+        "46272",
+        "46273",
+        "46274",
+        "46275",
+        "46276",
+        "46277",
+        "46278",
+        "46279",
+        "46280",
+        "46281",
+        "46282",
+        "46283",
+        "46284",
+        "46285",
+        "46286",
+        "46287",
+        "46288",
+        "46289",
+        "46290",
+        "46291",
+        "46292",
+        "46293",
+        "46294",
+        "46295",
+        "46296",
+        "46297",
+        "46298",
+        "46299",
+        "46300",
+        "46301",
+        "46302",
+        "46303",
+        "46304",
+        "46305",
+        "46306",
+        "46307",
+        "46308",
+        "46309",
+        "46310",
+        "46311",
+        "46312",
+        "46313",
+        "46314",
+        "46315",
+        "46316",
+        "46317",
+        "46318",
+        "46319",
+        "46320",
+        "46321",
+        "46322",
+        "46323",
+        "46324",
+        "46325",
+        "46326",
+        "46327",
+        "46328",
+        "46329",
+        "46330",
+        "46331",
+        "46332",
+        "46333",
+        "46334",
+        "46335",
+        "46336",
+        "46337",
+        "46338",
+        "46339",
+        "46340",
+        "46341",
+        "46342",
+        "46343",
+        "46344",
+        "46345",
+        "46346",
+        "46347",
+        "46348",
+        "46349",
+        "46350",
+        "46351",
+        "46352",
+        "46353",
+        "46354",
+        "46355",
+        "46356",
+        "46357",
+        "46358",
+        "TOTAL",
+        "CIÊNCIA AO RESP",
+        "8614"
+      ],
+      "types": {
+        "8614": [],
+        "46055": [
+          "number_or_date"
+        ],
+        "46056": [
+          "number_or_date"
+        ],
+        "46057": [
+          "number_or_date"
+        ],
+        "46058": [
+          "number_or_date"
+        ],
+        "46059": [
+          "number_or_date"
+        ],
+        "46060": [
+          "number_or_date"
+        ],
+        "46061": [
+          "number_or_date"
+        ],
+        "46062": [
+          "number_or_date"
+        ],
+        "46063": [
+          "number_or_date"
+        ],
+        "46064": [
+          "number_or_date"
+        ],
+        "46065": [
+          "number_or_date"
+        ],
+        "46066": [
+          "number_or_date"
+        ],
+        "46067": [
+          "number_or_date"
+        ],
+        "46068": [
+          "number_or_date"
+        ],
+        "46069": [
+          "number_or_date"
+        ],
+        "46070": [
+          "number_or_date"
+        ],
+        "46071": [
+          "number_or_date"
+        ],
+        "46072": [
+          "number_or_date"
+        ],
+        "46073": [
+          "number_or_date"
+        ],
+        "46074": [
+          "number_or_date"
+        ],
+        "46075": [
+          "number_or_date"
+        ],
+        "46076": [
+          "number_or_date"
+        ],
+        "46077": [
+          "number_or_date"
+        ],
+        "46078": [
+          "number_or_date"
+        ],
+        "46079": [
+          "number_or_date"
+        ],
+        "46080": [
+          "number_or_date"
+        ],
+        "46081": [
+          "number_or_date"
+        ],
+        "46082": [
+          "number_or_date"
+        ],
+        "46083": [
+          "number_or_date"
+        ],
+        "46084": [
+          "number_or_date"
+        ],
+        "46085": [
+          "number_or_date"
+        ],
+        "46086": [
+          "number_or_date"
+        ],
+        "46087": [
+          "number_or_date"
+        ],
+        "46088": [
+          "number_or_date"
+        ],
+        "46089": [
+          "number_or_date"
+        ],
+        "46090": [
+          "number_or_date"
+        ],
+        "46091": [
+          "number_or_date"
+        ],
+        "46092": [
+          "number_or_date"
+        ],
+        "46093": [
+          "number_or_date"
+        ],
+        "46094": [
+          "number_or_date"
+        ],
+        "46095": [
+          "number_or_date"
+        ],
+        "46096": [
+          "number_or_date"
+        ],
+        "46097": [
+          "number_or_date"
+        ],
+        "46098": [
+          "number_or_date"
+        ],
+        "46099": [
+          "number_or_date"
+        ],
+        "46100": [
+          "number_or_date"
+        ],
+        "46101": [
+          "number_or_date"
+        ],
+        "46102": [
+          "number_or_date"
+        ],
+        "46103": [
+          "number_or_date"
+        ],
+        "46104": [
+          "number_or_date"
+        ],
+        "46105": [
+          "number_or_date"
+        ],
+        "46106": [
+          "number_or_date"
+        ],
+        "46107": [
+          "number_or_date"
+        ],
+        "46108": [
+          "number_or_date"
+        ],
+        "46109": [
+          "number_or_date"
+        ],
+        "46110": [
+          "number_or_date"
+        ],
+        "46111": [
+          "number_or_date"
+        ],
+        "46112": [
+          "number_or_date"
+        ],
+        "46113": [
+          "number_or_date"
+        ],
+        "46114": [
+          "number_or_date"
+        ],
+        "46115": [
+          "number_or_date"
+        ],
+        "46116": [
+          "number_or_date"
+        ],
+        "46117": [
+          "number_or_date"
+        ],
+        "46118": [
+          "number_or_date"
+        ],
+        "46119": [
+          "number_or_date"
+        ],
+        "46120": [
+          "number_or_date"
+        ],
+        "46121": [
+          "number_or_date"
+        ],
+        "46122": [
+          "number_or_date"
+        ],
+        "46123": [
+          "number_or_date"
+        ],
+        "46124": [
+          "number_or_date"
+        ],
+        "46125": [
+          "number_or_date"
+        ],
+        "46126": [
+          "number_or_date"
+        ],
+        "46127": [
+          "number_or_date"
+        ],
+        "46128": [
+          "number_or_date"
+        ],
+        "46129": [
+          "number_or_date"
+        ],
+        "46130": [
+          "number_or_date"
+        ],
+        "46131": [
+          "number_or_date"
+        ],
+        "46132": [
+          "number_or_date"
+        ],
+        "46133": [
+          "number_or_date"
+        ],
+        "46134": [
+          "number_or_date"
+        ],
+        "46135": [
+          "number_or_date"
+        ],
+        "46136": [
+          "number_or_date"
+        ],
+        "46137": [
+          "number_or_date"
+        ],
+        "46138": [
+          "number_or_date"
+        ],
+        "46139": [
+          "number_or_date"
+        ],
+        "46140": [
+          "number_or_date"
+        ],
+        "46141": [
+          "number_or_date"
+        ],
+        "46142": [
+          "number_or_date"
+        ],
+        "46143": [
+          "number_or_date"
+        ],
+        "46144": [
+          "number_or_date"
+        ],
+        "46145": [
+          "number_or_date"
+        ],
+        "46146": [
+          "number_or_date"
+        ],
+        "46147": [
+          "number_or_date"
+        ],
+        "46148": [
+          "number_or_date"
+        ],
+        "46149": [
+          "number_or_date"
+        ],
+        "46150": [
+          "number_or_date"
+        ],
+        "46151": [
+          "number_or_date"
+        ],
+        "46152": [
+          "number_or_date"
+        ],
+        "46153": [
+          "number_or_date"
+        ],
+        "46154": [
+          "number_or_date"
+        ],
+        "46155": [
+          "number_or_date"
+        ],
+        "46156": [
+          "number_or_date"
+        ],
+        "46157": [
+          "number_or_date"
+        ],
+        "46158": [
+          "number_or_date"
+        ],
+        "46159": [
+          "number_or_date"
+        ],
+        "46160": [
+          "number_or_date"
+        ],
+        "46161": [
+          "number_or_date"
+        ],
+        "46162": [
+          "number_or_date"
+        ],
+        "46163": [
+          "number_or_date"
+        ],
+        "46164": [
+          "number_or_date"
+        ],
+        "46165": [
+          "number_or_date"
+        ],
+        "46166": [
+          "number_or_date"
+        ],
+        "46167": [
+          "number_or_date"
+        ],
+        "46168": [
+          "number_or_date"
+        ],
+        "46169": [
+          "number_or_date"
+        ],
+        "46170": [
+          "number_or_date"
+        ],
+        "46171": [
+          "number_or_date"
+        ],
+        "46172": [
+          "number_or_date"
+        ],
+        "46173": [
+          "number_or_date"
+        ],
+        "46174": [
+          "number_or_date"
+        ],
+        "46175": [
+          "number_or_date"
+        ],
+        "46176": [
+          "number_or_date"
+        ],
+        "46177": [
+          "number_or_date"
+        ],
+        "46178": [
+          "number_or_date"
+        ],
+        "46179": [
+          "number_or_date"
+        ],
+        "46180": [
+          "number_or_date"
+        ],
+        "46181": [
+          "number_or_date"
+        ],
+        "46182": [
+          "number_or_date"
+        ],
+        "46183": [
+          "number_or_date"
+        ],
+        "46184": [
+          "number_or_date"
+        ],
+        "46185": [
+          "number_or_date"
+        ],
+        "46186": [
+          "number_or_date"
+        ],
+        "46187": [
+          "number_or_date"
+        ],
+        "46188": [
+          "number_or_date"
+        ],
+        "46189": [
+          "number_or_date"
+        ],
+        "46190": [
+          "number_or_date"
+        ],
+        "46191": [
+          "number_or_date"
+        ],
+        "46192": [
+          "number_or_date"
+        ],
+        "46193": [
+          "number_or_date"
+        ],
+        "46194": [
+          "number_or_date"
+        ],
+        "46195": [
+          "number_or_date"
+        ],
+        "46196": [
+          "number_or_date"
+        ],
+        "46197": [
+          "number_or_date"
+        ],
+        "46198": [
+          "number_or_date"
+        ],
+        "46199": [
+          "number_or_date"
+        ],
+        "46200": [
+          "number_or_date"
+        ],
+        "46201": [
+          "number_or_date"
+        ],
+        "46202": [
+          "number_or_date"
+        ],
+        "46203": [
+          "number_or_date"
+        ],
+        "46204": [
+          "number_or_date"
+        ],
+        "46205": [
+          "number_or_date"
+        ],
+        "46206": [
+          "number_or_date"
+        ],
+        "46207": [
+          "number_or_date"
+        ],
+        "46208": [
+          "number_or_date"
+        ],
+        "46209": [
+          "number_or_date",
+          "text"
+        ],
+        "46210": [
+          "number_or_date"
+        ],
+        "46211": [
+          "number_or_date"
+        ],
+        "46212": [
+          "number_or_date"
+        ],
+        "46213": [
+          "number_or_date"
+        ],
+        "46214": [
+          "number_or_date"
+        ],
+        "46215": [
+          "number_or_date"
+        ],
+        "46216": [
+          "number_or_date"
+        ],
+        "46217": [
+          "number_or_date"
+        ],
+        "46218": [
+          "number_or_date"
+        ],
+        "46219": [
+          "number_or_date"
+        ],
+        "46220": [
+          "number_or_date"
+        ],
+        "46221": [
+          "number_or_date"
+        ],
+        "46222": [
+          "number_or_date"
+        ],
+        "46223": [
+          "number_or_date"
+        ],
+        "46224": [
+          "number_or_date"
+        ],
+        "46225": [
+          "number_or_date"
+        ],
+        "46226": [
+          "number_or_date"
+        ],
+        "46227": [
+          "number_or_date"
+        ],
+        "46228": [
+          "number_or_date"
+        ],
+        "46229": [
+          "number_or_date"
+        ],
+        "46230": [
+          "number_or_date"
+        ],
+        "46231": [
+          "number_or_date"
+        ],
+        "46232": [
+          "number_or_date"
+        ],
+        "46233": [
+          "number_or_date"
+        ],
+        "46234": [
+          "number_or_date"
+        ],
+        "46235": [
+          "number_or_date"
+        ],
+        "46236": [
+          "number_or_date"
+        ],
+        "46237": [
+          "number_or_date"
+        ],
+        "46238": [
+          "number_or_date"
+        ],
+        "46239": [
+          "number_or_date"
+        ],
+        "46240": [
+          "number_or_date"
+        ],
+        "46241": [
+          "number_or_date"
+        ],
+        "46242": [
+          "number_or_date"
+        ],
+        "46243": [
+          "number_or_date"
+        ],
+        "46244": [
+          "number_or_date"
+        ],
+        "46245": [
+          "number_or_date"
+        ],
+        "46246": [
+          "number_or_date"
+        ],
+        "46247": [
+          "number_or_date"
+        ],
+        "46248": [
+          "number_or_date"
+        ],
+        "46249": [
+          "number_or_date"
+        ],
+        "46250": [
+          "number_or_date"
+        ],
+        "46251": [
+          "number_or_date"
+        ],
+        "46252": [
+          "number_or_date"
+        ],
+        "46253": [
+          "number_or_date"
+        ],
+        "46254": [
+          "number_or_date"
+        ],
+        "46255": [
+          "number_or_date"
+        ],
+        "46256": [
+          "number_or_date"
+        ],
+        "46257": [
+          "number_or_date"
+        ],
+        "46258": [
+          "number_or_date"
+        ],
+        "46259": [
+          "number_or_date"
+        ],
+        "46260": [
+          "number_or_date"
+        ],
+        "46261": [
+          "number_or_date"
+        ],
+        "46262": [
+          "number_or_date"
+        ],
+        "46263": [
+          "number_or_date"
+        ],
+        "46264": [
+          "number_or_date"
+        ],
+        "46265": [
+          "number_or_date"
+        ],
+        "46266": [
+          "number_or_date"
+        ],
+        "46267": [
+          "number_or_date"
+        ],
+        "46268": [
+          "number_or_date"
+        ],
+        "46269": [
+          "number_or_date"
+        ],
+        "46270": [
+          "number_or_date"
+        ],
+        "46271": [
+          "number_or_date"
+        ],
+        "46272": [
+          "number_or_date"
+        ],
+        "46273": [
+          "number_or_date"
+        ],
+        "46274": [
+          "number_or_date"
+        ],
+        "46275": [
+          "number_or_date"
+        ],
+        "46276": [
+          "number_or_date"
+        ],
+        "46277": [
+          "number_or_date"
+        ],
+        "46278": [
+          "number_or_date"
+        ],
+        "46279": [
+          "number_or_date"
+        ],
+        "46280": [
+          "number_or_date"
+        ],
+        "46281": [
+          "number_or_date"
+        ],
+        "46282": [
+          "number_or_date"
+        ],
+        "46283": [
+          "number_or_date"
+        ],
+        "46284": [
+          "number_or_date"
+        ],
+        "46285": [
+          "number_or_date"
+        ],
+        "46286": [
+          "number_or_date"
+        ],
+        "46287": [
+          "number_or_date"
+        ],
+        "46288": [
+          "number_or_date"
+        ],
+        "46289": [
+          "number_or_date"
+        ],
+        "46290": [
+          "number_or_date"
+        ],
+        "46291": [
+          "number_or_date"
+        ],
+        "46292": [
+          "number_or_date"
+        ],
+        "46293": [
+          "number_or_date"
+        ],
+        "46294": [
+          "number_or_date"
+        ],
+        "46295": [
+          "number_or_date"
+        ],
+        "46296": [
+          "number_or_date"
+        ],
+        "46297": [
+          "number_or_date"
+        ],
+        "46298": [
+          "number_or_date"
+        ],
+        "46299": [
+          "number_or_date"
+        ],
+        "46300": [
+          "number_or_date"
+        ],
+        "46301": [
+          "number_or_date"
+        ],
+        "46302": [
+          "number_or_date"
+        ],
+        "46303": [
+          "number_or_date"
+        ],
+        "46304": [
+          "number_or_date"
+        ],
+        "46305": [
+          "number_or_date"
+        ],
+        "46306": [
+          "number_or_date"
+        ],
+        "46307": [
+          "number_or_date"
+        ],
+        "46308": [
+          "number_or_date"
+        ],
+        "46309": [
+          "number_or_date"
+        ],
+        "46310": [
+          "number_or_date"
+        ],
+        "46311": [
+          "number_or_date"
+        ],
+        "46312": [
+          "number_or_date"
+        ],
+        "46313": [
+          "number_or_date"
+        ],
+        "46314": [
+          "number_or_date"
+        ],
+        "46315": [
+          "number_or_date"
+        ],
+        "46316": [
+          "number_or_date"
+        ],
+        "46317": [
+          "number_or_date"
+        ],
+        "46318": [
+          "number_or_date"
+        ],
+        "46319": [
+          "number_or_date"
+        ],
+        "46320": [
+          "number_or_date"
+        ],
+        "46321": [
+          "number_or_date"
+        ],
+        "46322": [
+          "number_or_date"
+        ],
+        "46323": [
+          "number_or_date"
+        ],
+        "46324": [
+          "number_or_date"
+        ],
+        "46325": [
+          "number_or_date"
+        ],
+        "46326": [
+          "number_or_date"
+        ],
+        "46327": [
+          "number_or_date"
+        ],
+        "46328": [
+          "number_or_date"
+        ],
+        "46329": [
+          "number_or_date"
+        ],
+        "46330": [
+          "number_or_date"
+        ],
+        "46331": [
+          "number_or_date"
+        ],
+        "46332": [
+          "number_or_date"
+        ],
+        "46333": [
+          "number_or_date"
+        ],
+        "46334": [
+          "number_or_date"
+        ],
+        "46335": [
+          "number_or_date"
+        ],
+        "46336": [
+          "number_or_date"
+        ],
+        "46337": [
+          "number_or_date"
+        ],
+        "46338": [
+          "number_or_date"
+        ],
+        "46339": [
+          "number_or_date"
+        ],
+        "46340": [
+          "number_or_date"
+        ],
+        "46341": [
+          "number_or_date"
+        ],
+        "46342": [
+          "number_or_date"
+        ],
+        "46343": [
+          "number_or_date"
+        ],
+        "46344": [
+          "number_or_date"
+        ],
+        "46345": [
+          "number_or_date"
+        ],
+        "46346": [
+          "number_or_date"
+        ],
+        "46347": [
+          "number_or_date"
+        ],
+        "46348": [
+          "number_or_date"
+        ],
+        "46349": [
+          "number_or_date"
+        ],
+        "46350": [
+          "number_or_date"
+        ],
+        "46351": [
+          "number_or_date"
+        ],
+        "46352": [
+          "number_or_date"
+        ],
+        "46353": [
+          "number_or_date"
+        ],
+        "46354": [
+          "number_or_date"
+        ],
+        "46355": [
+          "number_or_date"
+        ],
+        "46356": [
+          "number_or_date"
+        ],
+        "46357": [
+          "number_or_date"
+        ],
+        "46358": [
+          "number_or_date"
+        ],
+        "NUMERO": [
+          "number_or_date",
+          "text"
+        ],
+        "NOME": [
+          "text"
+        ],
+        "TOTAL": [
+          "number_or_date",
+          "text"
+        ],
+        "CIÊNCIA AO RESP": []
+      },
+      "nrCandidates": [
+        "NUMERO"
+      ]
+    },
+    {
+      "name": "Carômetro1ano",
+      "headerRow": 1,
+      "rows": 948,
+      "headers": [
+        "8632",
+        "8632",
+        "8632",
+        "8632"
+      ],
+      "types": {
+        "8632": [
+          "number_or_date",
+          "text"
+        ]
+      },
+      "nrCandidates": []
+    }
+  ]
+}
